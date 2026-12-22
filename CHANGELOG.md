@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.8.2](https://github.com/feauche-labs/wave-shell/compare/v1.8.1...v1.8.2) (2026-12-22)
+
+
+### Исправлено
+
+* обновлены сторонние библиотеки с найденными уязвимостями ([4fa90f1](https://github.com/feauche-labs/wave-shell/commit/4fa90f1c7a83f40d74560a260e38c157a7e41dcb))
+* окна больше не прыгают к центру при изменённом масштабе; крестик сразу отключает сервер, без вопроса ([442662a](https://github.com/feauche-labs/wave-shell/commit/442662a5bc6fec588bb3ae58ed6fb37cdebb29af))
+
 ## [1.8.1](https://github.com/feauche-labs/wave-shell/compare/v1.8.0...v1.8.1) (2026-11-20)
 
 
