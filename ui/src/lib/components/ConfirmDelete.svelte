@@ -85,10 +85,10 @@
   :global(.confirm) {
     position: fixed;
     z-index: 51;
-    top: 50%;
-    left: 50%;
+    inset: 0;
+    margin: auto;
+    height: fit-content;
     width: min(400px, calc(100vw - 32px));
-    transform: translate(-50%, -50%);
     animation: alert-in 340ms var(--spring);
     display: grid;
     gap: 12px;

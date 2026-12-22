@@ -265,9 +265,10 @@
     position: fixed;
     z-index: 51;
     top: min(18vh, 140px);
-    left: 50%;
+    left: 0;
+    right: 0;
+    margin-inline: auto;
     width: min(560px, calc(100vw - 24px));
-    transform: translateX(-50%);
     border: 0.5px solid var(--glass-edge);
     border-radius: var(--r-panel);
     background: var(--glass);
@@ -280,7 +281,7 @@
   @keyframes pop {
     from {
       opacity: 0;
-      transform: translateX(-50%) scale(0.98);
+      transform: scale(0.98);
     }
   }
   :global(.sr) {

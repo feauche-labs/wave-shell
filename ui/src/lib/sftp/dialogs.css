@@ -2,9 +2,9 @@
 .sf-dialog {
   position: fixed;
   z-index: 51;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
+  inset: 0;
+  margin: auto;
+  height: fit-content;
   animation: alert-in 340ms var(--spring);
   width: min(380px, calc(100vw - 32px));
   display: grid;

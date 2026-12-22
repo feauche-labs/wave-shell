@@ -93,8 +93,8 @@
   :global(.prefs) {
     position: fixed;
     z-index: 51;
-    top: 50%;
-    left: 50%;
+    inset: 0;
+    margin: auto;
     width: min(660px, calc(100vw - 24px));
     height: min(620px, calc(100vh - 48px));
     display: flex;
@@ -104,13 +104,12 @@
     border-radius: var(--r-sheet);
     background: var(--bg);
     box-shadow: var(--shadow);
-    transform: translate(-50%, -50%);
     animation: prefs-in 380ms var(--spring);
   }
   @keyframes prefs-in {
     from {
       opacity: 0;
-      transform: translate(-50%, -48%) scale(0.96);
+      transform: translateY(2%) scale(0.96);
     }
   }
   header {

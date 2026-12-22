@@ -76,9 +76,11 @@
   }
   .banner {
     position: absolute;
-    left: 50%;
+    left: 0;
+    right: 0;
     bottom: 16px;
-    transform: translateX(-50%);
+    width: fit-content;
+    margin-inline: auto;
     z-index: 5;
     display: flex;
     align-items: center;
@@ -113,7 +115,7 @@
   @keyframes up {
     from {
       opacity: 0;
-      transform: translate(-50%, 6px);
+      transform: translateY(6px);
     }
   }
 </style>

@@ -14,7 +14,6 @@
   import { vault } from '$lib/stores/vault.svelte';
   import { isApple, isMac, shortcutKey } from '$lib/util/platform';
   import { edge } from '$lib/util/scroll-edge.svelte';
-  import CloseServerDialog from './CloseServerDialog.svelte';
   import { isHostWindow } from './host-window';
   import HotkeysDialog from '$lib/help/HotkeysDialog.svelte';
   import CommandPalette from './CommandPalette.svelte';
@@ -305,7 +304,6 @@
 {#if waveUpdate.open}<UpdateSheet />{/if}
 <ConfirmDelete />
 <HostKeyDialog />
-<CloseServerDialog />
 <HotkeysDialog />
 <Toasts />
 

@@ -378,11 +378,15 @@ svg.lucide {
 :root[data-theme='dark'] .overlay {
   background: rgb(0 0 0 / 0.38);
 }
-/* Centered dialogs grow out of the middle with a spring. */
+/*
+ * Centered dialogs grow out of the middle with a spring. Wave: they are centered by layout (`inset: 0` +
+ * `margin: auto`), never by `translate(-50%, -50%)`: at an interface scale other than 100 % WebKit animates
+ * such a translate unscaled, so the window appeared up and to the left and then jumped to the middle.
+ */
 @keyframes alert-in {
   from {
     opacity: 0;
-    transform: translate(-50%, -50%) scale(0.92);
+    transform: scale(0.92);
   }
 }
 @keyframes fade {

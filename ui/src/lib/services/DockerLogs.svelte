@@ -127,11 +127,10 @@
   :global(.logs-dialog) {
     position: fixed;
     z-index: 51;
-    top: 50%;
-    left: 50%;
+    inset: 0;
+    margin: auto;
     width: min(980px, calc(100vw - 40px));
     height: min(720px, calc(100vh - 60px));
-    transform: translate(-50%, -50%);
     display: flex;
     flex-direction: column;
     overflow: hidden;

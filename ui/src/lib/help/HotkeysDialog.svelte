@@ -44,12 +44,12 @@
     container-type: inline-size;
     position: fixed;
     z-index: 51;
-    top: 50%;
-    left: 50%;
+    inset: 0;
+    margin: auto;
+    height: fit-content;
     width: min(680px, calc(100vw - 32px));
     max-height: calc(100vh - 48px);
     overflow-y: auto;
-    transform: translate(-50%, -50%);
     animation: alert-in 340ms var(--spring);
     padding: 22px 22px 24px;
     border: 0.5px solid var(--border);
